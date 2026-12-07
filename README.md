@@ -4,7 +4,7 @@ python
 class MuftiHabib:
     role      = "Final-year B.Tech CSE student"
     location  = "Greater Noida, India"
-    focus     = ["Deep Learning", "Computer Vision", "Medical Imaging"]
+    focus     = ["Deep Learning", "Computer Vision", "Machine learning"]
     also_does = ["Java backend", "Node.js + MySQL web apps", "Data analysis"]
     learning  = ["MLOps", "Model deployment", "Cloud"]
     open_to   = "ML / Software Engineering roles — 2027"

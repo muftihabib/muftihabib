@@ -138,7 +138,7 @@ mufti = {
 
 ---
 
-<p align="center"><b>💬 Let's build something intelligent together — reach out on <a href="https://www.linkedin.com/in/muftihabib0781">LinkedIn</a> or <a href="mailto:YOUR_EMAIL@example.com">email</a>.</b></p>
+<p align="center"><b>💬 Let's build something intelligent together — reach out on <a href="https://www.linkedin.com/in/muftihabib0781">LinkedIn</a> or <a href="mailto:habibmufti2005@gmail.com">email</a>.</b></p>
 
 <!-- ===== Footer ===== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer"/>
